@@ -1,0 +1,9 @@
+Executar a etapa de Deploy e Monitoramento encerra o ciclo entregando valor real ao usuário com segurança e visibilidade. Colocar código no ar sem observar o comportamento em produção deixa falhas silenciosas, regressões e erros de ambiente passarem despercebidos.Por que executar cada item da etapa 5Build de Produção: 
+
+Garante que o código compila sem erros de tipo, aplica otimizações (minification, tree shaking, bundling) e resolve variáveis de ambiente reais antes da publicação.Code Review: Traz um segundo olhar sobre legibilidade, regras de negócio, segurança e possíveis efeitos colaterais, reduzindo bugs e compartilhando conhecimento no time.
+
+Observabilidade: Permite detectar rapidamente quedas, picos de latência, erros 4xx/5xx ou falhas de runtime após o deploy, em vez de depender de reclamações de usuários.Como aplicar na práticaBuild de Produção: Execute o comando de build da aplicação (ex.: npm run build ou ng build) com as variáveis de ambiente de produção configuradas.
+
+Confirme que não há alertas críticos quebrando rotas, assets ou chunks.Code Review: Abra o Pull Request com descrição clara do problema resolvido, decisões técnicas relevantes e evidências (prints, testes ou payloads quando aplicável). Responda aos apontamentos, resolva conflitos com a branch base e garanta a aprovação antes do merge.
+
+Observabilidade: Acompanhe os logs da aplicação, métricas de resposta HTTP (especialmente erros 404 e 500) e relatórios de erro em frontend/backend logo após o deploy. Valide o fluxo principal em produção e tenha um plano de rollback pronto caso surja regressão crítica.
