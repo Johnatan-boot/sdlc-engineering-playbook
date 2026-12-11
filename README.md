@@ -26,3 +26,19 @@ Transformar boas práticas de engenharia em um processo repetível e auditável,
 9. **Segurança e Conformidade** (O "Proteger")
 10. **Documentação Viva e Handover** (O "Compartilhar")
 11. **Desativação / Sunset** (O "Encerrar")
+
+# 🤖 Sweet FlowJ Automação — Dossiê de Engenharia de Software
+
+## 📌 Visão Geral
+O **Sweet FlowJ Automação** é o módulo de automação, supervisão industrial e gêmeo digital voltado à execução física na cozinha de confeitaria — conectando pedidos e receitas ao controle de estoque via sensores (`KG`, `LT`, `ML`), esteiras transportadoras, braços robóticos especializados e visualização 3D da planta fabril.
+
+## 🗺️ Navegação do Dossiê
+- [Etapa 1 — Planejamento e Requisitos](./01-planejamento-e-requisitos.md)
+- [Etapa 2 — Design e Arquitetura](./02-design-e-arquitetura.md)
+- [Etapas 3 e 4 — Evolução Técnica e Lições Aprendidas](./03-evolucao-e-licoes.md)
+
+## 🧩 Módulos e Capacidades Principais
+- **Chefe de Confeitaria:** Recebimento de comandas, cruzamento com leitura real de estoque/validade dos sensores, roteiro técnico (*Mise en Place*, massas, recheios, coberturas e temperaturas de forno/batedeira), despacho para a linha e base de conhecimento/consulta com IA no servidor.
+- **Controle de Esteiras:** Controle global (Ligar Linha Completa e Parada de Emergência) e individual para 4 tramos (*Mise en Place* & Formas, Dosagem -> Forno, Túnel de Resfriamento, Acabamento & Embalagem), com PWM (`0–100%` e `m/min`), sentido, comportas desviadoras, corrente (`A`), temperatura (`°C`) e intertravamento por sensores ópticos IR.
+- **Braços Robóticos (`BR-01` a `BR-04`):** Controle cinemático e rotinas para batedeira (`BR-01`), carregamento de forno com pá PTFE (`BR-02`), retirada de forno e rack seguro com pinça refratária (`BR-03`) e recheios/coberturas/cadeia de frio em geladeira (`3.5°C`) e freezer (`-19°C`) (`BR-04`), com juntas manuais, `Home` e `E-STOP`.
+- **Planta 3D Cozinha:** Layouts padronizados em três escalas (**Pequena · 45 m²**, **Média · 96 m²** e **Grande · 216 m²**), integrando estoque com sensores, balcões inox, pias duplas, equipamentos de cocção/robótica e frio com inspeção de telemetria em tempo real.
